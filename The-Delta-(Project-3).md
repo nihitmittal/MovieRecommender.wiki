@@ -28,4 +28,21 @@ We have added the feature where you will get the YouTube links to watch the trai
 
 ![Screen%20Recording%202023-11-27%20at%202 15 21%E2%80%AFAM](https://github.com/nihitmittal/MovieRecommender/assets/52000096/5ce9b9c3-36d6-48c6-ba9b-bc512bd919a1)
 
-### 
+### Improved UI
+
+We have made a Clear, Intuitive UI Design as compared to the one already present 
+
+Older Version:
+
+New Version:
+![ImprovedUI](https://github.com/nihitmittal/MovieRecommender/assets/52000096/7a25013c-611d-4c34-905c-3bfba198efbc)
+
+## Bugs 
+
+### Cross Platform Support
+
+The former version of the application was supported only on Windows OS but now with the updated and enhanced version, the application is supported on every platform and browser.
+
+
+
+
