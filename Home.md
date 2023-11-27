@@ -3,6 +3,6 @@ Movie Recommender System recommends movies similar to the movie user likes and a
 # Architecture 
 
 
-![](https://user-images.githubusercontent.com/36665975/168742738-5435cf76-1a42-4d87-94b4-999e5bfc48d3.png)
+![Architecture.png](https://github.com/nihitmittal/MovieRecommender/blob/master/asset/Architecture.png)
 
 
