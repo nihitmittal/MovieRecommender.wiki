@@ -1,2 +1,31 @@
 # The Delta 
-This is a brief summary of all the changes that are made as a part of this project from the older version  
+
+This is a brief summary of all the changes that are made as a part of this project from the [older version](https://github.com/raghavnarula/MovieRecommender.git)
+
+## Enhancements 
+
+This lists the newly added features
+
+### The Information about the selected Movie 
+
+Initially there was no information present either for the selected movie or the recommended movies
+
+Now,You will get the relevant information for both the selected and the recommended movies
+ 
+<img width="1728" alt="image" src="https://github.com/nihitmittal/MovieRecommender/assets/52000096/d50185ed-af90-44c2-b07a-e966197251a7">
+
+### Web Scrapping of the Comments
+
+Initially, We were able to see any comments if none of the users using the application had given comments
+
+Now, We are doing a web scrapping of the comments from IMBD website
+
+<img width="1728" alt="image" src="https://github.com/nihitmittal/MovieRecommender/assets/52000096/5418294e-0308-4d59-af5b-9e8ffdbe31ca">
+
+### Links to trailer 
+
+We have added the feature where you will get the YouTube links to watch the trailer for both selected and recommended movie 
+
+![Screen%20Recording%202023-11-27%20at%202 15 21%E2%80%AFAM](https://github.com/nihitmittal/MovieRecommender/assets/52000096/5ce9b9c3-36d6-48c6-ba9b-bc512bd919a1)
+
+### 
