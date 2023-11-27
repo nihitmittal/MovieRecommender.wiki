@@ -31,6 +31,8 @@ Now, We are doing a web scrapping of the comments from IMBD website
 We have added the feature where you will get the YouTube links to watch the trailer for both selected and recommended movie 
 
 
+![Youtube Trailer](https://github.com/nihitmittal/MovieRecommender/blob/master/asset/links.gif)
+
 ### Improved UI
 
 We have made a Clear, Intuitive UI Design as compared to the one already present 
