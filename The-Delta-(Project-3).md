@@ -10,13 +10,17 @@ This lists the newly added features
 
 Initially there was no information present either for the selected movie or the recommended movies
 
+![WhatsApp Image 2023-11-27 at 11 17 06](https://github.com/nihitmittal/MovieRecommender/assets/52000096/b4d0cbc1-d383-44b8-a401-20f58a60020a)
+
 Now,You will get the relevant information for both the selected and the recommended movies
  
 <img width="1728" alt="image" src="https://github.com/nihitmittal/MovieRecommender/assets/52000096/d50185ed-af90-44c2-b07a-e966197251a7">
 
 ### Web Scrapping of the Comments
 
-Initially, We were able to see any comments if none of the users using the application had given comments
+Initially, We were not able to see any comments if none of the users using the application had given comments
+
+![WhatsApp Image 2023-11-27 at 11 19 23](https://github.com/nihitmittal/MovieRecommender/assets/52000096/89364236-a3db-4d9d-bcf4-c0a2a6266a79)
 
 Now, We are doing a web scrapping of the comments from IMBD website
 
