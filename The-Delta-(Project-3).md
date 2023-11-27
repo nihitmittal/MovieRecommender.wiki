@@ -38,7 +38,10 @@ We have made a Clear, Intuitive UI Design as compared to the one already present
 
 Older Version:
 
+![OlderVersion](https://github.com/nihitmittal/MovieRecommender/assets/52000096/fccee461-24cf-42e4-8fda-0538b3b285e7)
+
 New Version:
+
 ![ImprovedUI](https://github.com/nihitmittal/MovieRecommender/assets/52000096/7a25013c-611d-4c34-905c-3bfba198efbc)
 
 ## Bugs 
