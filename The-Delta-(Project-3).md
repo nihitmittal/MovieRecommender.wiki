@@ -44,6 +44,24 @@ New Version:
 
 ![ImprovedUI](https://github.com/nihitmittal/MovieRecommender/assets/52000096/7a25013c-611d-4c34-905c-3bfba198efbc)
 
+### Improved Test Cases 
+
+The test suite for the "rcmd" function covers:
+
+1. *Title Variations Tests:*
+   - Checks recommendations for "Toy Story" in different cases.
+
+2. *Specific Movie Tests:*
+   - Tests recommendations for specific movies or genres.
+
+3. *Negative Testing - Edge Cases and Error Handling Tests:*
+   - Handles cases like empty input, invalid queries, gibberish, unicode chars, case senstivity, duplicates and unexpected input.
+
+4. *General Functionality Tests:*
+   - Ensures consistent recommendations for varying case inputs.
+
+Each test case uses assertions to compare the actual output with the expected output, ensuring the reliability of the recommender app.
+
 ## Bugs 
 
 ### Cross Platform Support
